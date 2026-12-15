@@ -4,8 +4,6 @@ A skill to guide AI agents on using Obsidian Bases (JSON-based organization).
 
 ## Define custom summary formulas
 
-Under the "Define custom summary formulas" section, add these two sentences that make the example usable:
-
 > **In summary formulas, the values key word is a list containing all of the values for that property across every note in the result set.**
 
 > This global summaries section "is different from the summaries section in the view config (explained below)."
